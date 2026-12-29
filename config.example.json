@@ -1,0 +1,60 @@
+{
+  "theme_preset": "MidnightIndigo",
+  "theme": {
+    "dim_opacity": 52,
+    "dim_tint": "#080B14",
+    "accent_color": "#6366F1",
+    "border_width": 2,
+    "border_style": "Dashed",
+    "toolbar_bg": "#161A26F2",
+    "toolbar_border": "#414C69DC",
+    "toolbar_text": "#ECF0F8",
+    "toolbar_hover": "#2E364E",
+    "toolbar_scale": 1.0,
+    "corner_radius": 8
+  },
+  "hotkeys": {
+    "capture_region": "PrintScreen",
+    "capture_region_alt": "Ctrl+Shift+S",
+    "capture_fullscreen": "Ctrl+PrintScreen",
+    "capture_window": "Alt+PrintScreen",
+    "pin_clipboard": "Ctrl+Shift+P"
+  },
+  "workflow": {
+    "enter_action": "CopyAndClose",
+    "auto_copy_on_select": false,
+    "auto_save_on_copy": false,
+    "window_snap": true,
+    "capture_cursor": false,
+    "show_magnifier": true,
+    "magnifier_zoom": 8,
+    "color_format": "Hex",
+    "show_notifications": true,
+    "start_with_windows": false,
+    "font_path": null
+  },
+  "output": {
+    "default_format": "Png",
+    "jpeg_quality": 92,
+    "save_dir": "",
+    "filename_pattern": "Snap_{YYYY}-{MM}-{DD}_{HH}-{mm}-{ss}"
+  },
+  "tools": {
+    "default_tool": "Select",
+    "stroke_width": 3.0,
+    "font_size": 20.0,
+    "pixelate_size": 12,
+    "active_color": "#FF3B30",
+    "palette": [
+      "#FF3B30",
+      "#FF9500",
+      "#FFCC00",
+      "#34C759",
+      "#00C7BE",
+      "#007AFF",
+      "#AF52DE",
+      "#FFFFFF",
+      "#1C1C1E"
+    ]
+  }
+}

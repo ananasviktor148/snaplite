@@ -1,0 +1,16 @@
+# Rust build artifacts
+/target/
+
+# Local compiled binary (distributed via GitHub Releases)
+/snaplite.exe
+
+# Portable runtime config & captures
+/config.json
+/Captures/
+
+# OS & editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.bak
